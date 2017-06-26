@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: 0c35205aaa6a80547ae84ab933e18069
-timeCreated: 1433590926
+guid: 4b4cf4572d4294047a226d01f0a606da
+timeCreated: 1433680309
 licenseType: Free
 ModelImporter:
   serializedVersion: 18
@@ -161,7 +161,7 @@ ModelImporter:
       name: running
       takeName: mixamo.com
       firstFrame: 0
-      lastFrame: 42
+      lastFrame: 21
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
